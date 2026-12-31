@@ -1,6 +1,6 @@
 [build]
   # Publish static files directly; no Hugo build is needed for this site.
-  command = "mkdir -p public && cp index.html favicon.svg public/ && cp -R img public/"
+  command = "mkdir -p public && cp index.html resume.html favicon.svg public/ && cp -R img public/"
   publish = "public"
 
 [build.environment]
@@ -29,11 +29,6 @@
   for = "/img/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
-
-[[headers]]
-  for = "/img/resume.pdf"
-  [headers.values]
-    Cache-Control = "public, max-age=3600, must-revalidate"
 
 [[headers]]
   for = "/favicon.svg"
