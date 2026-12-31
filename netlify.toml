@@ -1,7 +1,7 @@
 [build]
-  # This is a framework-free static site; do not run a Hugo or other generator build.
-  command = "set -e; rm -rf public; mkdir public; cp index.html favicon.svg public/; cp -R img public/"
-  publish = "public"
+  # This is a framework-free static site; explicitly skip any dashboard Hugo build command.
+  command = ""
+  publish = "."
 
 [[headers]]
   for = "/*"
