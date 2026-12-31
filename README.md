@@ -10,12 +10,8 @@ This site is a single, static `index.html` file with inline CSS and no framework
 
 ## Netlify
 
-This repo includes `netlify.toml` configured to avoid the common deploy error:
+This repo includes `netlify.toml` configured for a plain static deploy:
 
-- `publish = "public"`
-- No Hugo or other framework build step is used
-- The build copies the deployable static files into `public/`
+- Netlify publishes from the repository root
+- The build command is explicitly empty, so no Hugo or other framework build runs
 - Security and cache headers are configured for the current Netlify deployment format
-- `public/` is generated during builds and ignored by Git
-
-That means deploys succeed even if Netlify expects a `public` deploy directory.
