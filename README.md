@@ -13,5 +13,5 @@ This site is a single, static `index.html` file with inline CSS and no framework
 This repo includes `netlify.toml` configured for a plain static deploy:
 
 - Netlify publishes from the repository root
-- The build command is explicitly empty, and `HUGO_VERSION` is unset, so no Hugo or other framework build runs
+- The build command is explicitly empty, so the site does not run Hugo or another framework build
 - Security and cache headers are configured for the current Netlify deployment format
