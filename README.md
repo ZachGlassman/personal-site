@@ -13,6 +13,8 @@ This site is a single, static `index.html` file with inline CSS and no framework
 This repo includes `netlify.toml` configured to avoid the common deploy error:
 
 - `publish = "public"`
-- Build command copies static files into `public/`
+- The build copies the deployable static files into `public/`
+- Security and cache headers are configured for the current Netlify deployment format
+- `public/` is generated during builds and ignored by Git
 
 That means deploys succeed even if Netlify expects a `public` deploy directory.

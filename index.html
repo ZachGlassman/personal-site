@@ -3,17 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Zachary Glassman</title>
-  <meta name="description" content="Zachary Glassman — data professional." />
+  <title>Zachary Glassman | Data Professional</title>
+  <meta name="description" content="Zachary Glassman is a data professional working across analytics, engineering, and modern data systems." />
+  <meta name="theme-color" content="#0a1020" />
+  <meta property="og:title" content="Zachary Glassman" />
+  <meta property="og:description" content="Data professional. Analytics, data engineering, and modern data systems." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://zacharyglassman.com/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <style>
     :root {
-      --bg: #0b1220;
-      --panel: rgba(17, 26, 43, 0.86);
-      --text: #e8eefc;
-      --muted: #a9b8d8;
-      --accent: #6ea8ff;
-      --border: rgba(167, 190, 238, 0.25);
-      --shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+      --bg: #090f1c;
+      --panel: rgba(15, 24, 42, 0.94);
+      --text: #edf3ff;
+      --muted: #adbada;
+      --accent: #79aaff;
+      --accent-strong: #9bc1ff;
+      --border: rgba(171, 194, 238, 0.16);
+      --shadow: 0 24px 80px rgba(0, 0, 0, 0.48);
     }
 
     * { box-sizing: border-box; }
@@ -23,13 +30,13 @@
       min-height: 100vh;
       display: grid;
       place-items: center;
-      padding: 1.25rem;
+      padding: 24px;
       font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
       color: var(--text);
       background:
-        radial-gradient(700px 400px at 85% -10%, rgba(110, 168, 255, .22), transparent 62%),
-        linear-gradient(165deg, #08101e 0%, #0b1220 60%, #121d32 100%);
-      overflow: hidden;
+        radial-gradient(720px 460px at 82% -12%, rgba(110, 168, 255, .18), transparent 62%),
+        linear-gradient(145deg, #070d19 0%, var(--bg) 62%, #111c31 100%);
+      overflow-x: hidden;
       position: relative;
     }
 
@@ -40,74 +47,173 @@
       height: 100%;
       z-index: 0;
       pointer-events: none;
+      opacity: 0.8;
     }
 
     .card {
-      width: min(100%, 700px);
+      width: min(100%, 820px);
       border: 1px solid var(--border);
-      border-radius: 20px;
+      border-radius: 24px;
       background: var(--panel);
       box-shadow: var(--shadow);
-      padding: 2rem;
-      text-align: center;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      padding: clamp(28px, 5vw, 44px);
       position: relative;
       z-index: 1;
     }
 
-    h1 {
-      margin: 0;
-      font-size: clamp(2rem, 7vw, 3rem);
-      line-height: 1.1;
+    .intro {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      align-items: center;
+      gap: clamp(20px, 4vw, 32px);
     }
 
-    p {
-      margin: .65rem 0 1.4rem;
+    .monogram {
+      width: 96px;
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      border: 1px solid rgba(190, 210, 248, 0.22);
+      background:
+        radial-gradient(circle at 35% 30%, rgba(155, 193, 255, 0.18), transparent 45%),
+        rgba(25, 38, 62, 0.58);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+      color: var(--accent-strong);
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.06em;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--accent-strong);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 4.1rem);
+      line-height: 1.1;
+      letter-spacing: -0.045em;
+    }
+
+    .role {
+      margin: 14px 0 0;
       color: var(--muted);
-      font-size: 1.05rem;
+      font-size: clamp(1rem, 2.5vw, 1.12rem);
+      line-height: 1.65;
+      max-width: 510px;
     }
 
     .links {
       display: flex;
-      justify-content: center;
-      gap: .7rem;
+      gap: 10px;
       flex-wrap: wrap;
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
     }
 
     a {
       text-decoration: none;
-      border-radius: 999px;
-      padding: .6rem 1rem;
-      font-weight: 600;
-      border: 1px solid rgba(180, 200, 240, .45);
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 0.92rem;
+      font-weight: 750;
+      border: 1px solid rgba(180, 200, 240, .19);
       color: var(--text);
-      background: rgba(20, 29, 48, .65);
+      background: rgba(25, 38, 62, .58);
+      transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
     }
 
     a.primary {
       border-color: transparent;
       color: #071126;
-      background: linear-gradient(135deg, var(--accent), #8abaff);
+      background: linear-gradient(135deg, var(--accent), #9bc1ff);
+    }
+
+    a:hover {
+      transform: translateY(-2px);
+      border-color: rgba(180, 210, 255, 0.42);
+      background: rgba(37, 55, 87, 0.82);
+    }
+
+    a.primary:hover {
+      background: linear-gradient(135deg, #91b7fa, #b1ccfa);
+    }
+
+    a:focus-visible {
+      outline: 3px solid rgba(121, 170, 255, 0.58);
+      outline-offset: 3px;
     }
 
     footer {
-      margin-top: 1.3rem;
+      margin-top: 22px;
       color: #7f92b8;
-      font-size: .9rem;
+      font-size: 0.82rem;
+    }
+
+    @media (max-width: 620px) {
+      body { padding: 14px; }
+      .card { padding: 24px; border-radius: 20px; }
+      .intro {
+        grid-template-columns: 72px 1fr;
+        gap: 16px;
+        align-items: start;
+      }
+      .monogram { width: 72px; font-size: 1.25rem; }
+      h1 { font-size: clamp(2.1rem, 12vw, 3.2rem); }
+      .role { grid-column: 1 / -1; margin-top: 4px; }
+      .links { display: grid; grid-template-columns: 1fr 1fr; }
+      a { text-align: center; }
+      a.primary { grid-column: 1 / -1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      a { transition: none; }
+      #pattern { display: none; }
     }
   </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Zachary Glassman",
+      "url": "https://zacharyglassman.com/",
+      "jobTitle": "Data Professional",
+      "email": "mailto:zach.glassman@gmail.com",
+      "sameAs": [
+        "https://github.com/zachglassman",
+        "https://www.linkedin.com/in/zachary-glassman-7088844b/"
+      ]
+    }
+  </script>
 </head>
 <body>
   <canvas id="pattern" aria-hidden="true"></canvas>
 
   <main class="card">
-    <h1>Zachary Glassman</h1>
-    <p>Data professional.</p>
+    <section class="intro" aria-labelledby="name">
+      <div class="monogram" aria-hidden="true">ZG</div>
+      <div>
+        <p class="eyebrow">Based in the United States</p>
+        <h1 id="name">Zachary Glassman</h1>
+        <p class="role">I work with data across analytics, engineering, and modern data systems.</p>
+      </div>
+    </section>
 
-    <div class="links">
-      <a class="primary" href="mailto:zach.glassman@gmail.com">Email</a>
-      <a href="https://github.com/zachglassman">GitHub</a>
-      <a href="https://www.linkedin.com/in/zachary-glassman-7088844b/">LinkedIn</a>
-    </div>
+    <nav class="links" aria-label="Professional links">
+      <a class="primary" href="mailto:zach.glassman@gmail.com">Email me</a>
+      <a href="https://github.com/zachglassman" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/zachary-glassman-7088844b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="img/resume.pdf">Resume</a>
+    </nav>
 
     <footer>© <span id="year"></span></footer>
   </main>
@@ -116,7 +222,7 @@
     document.getElementById('year').textContent = new Date().getFullYear();
 
     const canvas = document.getElementById('pattern');
-    const ctx = canvas.getContext('2d');
+    const ctx = canvas.getContext('2d', { alpha: true });
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     const randomInRange = (min, max) => min + Math.random() * (max - min);
@@ -140,6 +246,8 @@
       return {
         a,
         b,
+        c: Math.floor(randomInRange(2, 7)),
+        d: Math.floor(randomInRange(2, 7)),
         basePhase: randomInRange(0, Math.PI * 2),
         phaseVelocity: randomInRange(-0.34, 0.34),
         centerX: randomInRange(width * 0.18, width * 0.82),
@@ -148,15 +256,17 @@
         radiusY: randomInRange(height * 0.12, height * 0.3),
         stroke: `hsla(${Math.floor(randomInRange(195, 240))}, 90%, ${Math.floor(randomInRange(62, 78))}%, ${randomInRange(0.12, 0.22).toFixed(3)})`,
         lineWidth: randomInRange(0.9, 1.6),
+        tilt: randomInRange(-0.42, 0.42),
       };
     };
 
     let width = window.innerWidth;
     let height = window.innerHeight;
     let families = [];
-    const familyCount = 3;
-    const steps = 1400;
+    const familyCount = 4;
+    const steps = 1100;
     let animationFrameId = null;
+    let lastFrameTime = 0;
     const startTime = performance.now();
 
     const resizeCanvas = () => {
@@ -177,28 +287,67 @@
       ctx.clearRect(0, 0, width, height);
 
       for (const family of families) {
-        ctx.beginPath();
+        const phase = family.basePhase + family.phaseVelocity * seconds;
+        const driftX = Math.sin(seconds * 0.31 + family.basePhase) * width * 0.018;
+        const driftY = Math.cos(seconds * 0.27 + family.basePhase) * height * 0.016;
+        const centerX = family.centerX + driftX;
+        const centerY = family.centerY + driftY;
 
-        for (let step = 0; step <= steps; step += 1) {
-          const t = (step / steps) * (Math.PI * 2);
-          const phase = family.basePhase + family.phaseVelocity * seconds;
-          const x = family.centerX + family.radiusX * Math.sin(family.a * t + phase);
-          const y = family.centerY + family.radiusY * Math.sin(family.b * t - phase * 0.55);
+        ctx.save();
+        ctx.translate(centerX, centerY);
+        ctx.rotate(family.tilt + Math.sin(seconds * 0.12 + family.basePhase) * 0.08);
+        ctx.translate(-centerX, -centerY);
+        ctx.shadowBlur = 8;
+        ctx.shadowColor = family.stroke;
+        ctx.globalCompositeOperation = 'screen';
 
-          if (step === 0) {
-            ctx.moveTo(x, y);
-          } else {
-            ctx.lineTo(x, y);
+        for (let layer = 0; layer < 3; layer += 1) {
+          ctx.beginPath();
+          const layerScale = 1 - layer * 0.12;
+          const layerPhase = phase + layer * 0.38;
+
+          for (let step = 0; step <= steps; step += 1) {
+            const t = (step / steps) * Math.PI * 2;
+            const harmonicX = Math.sin(family.a * t + layerPhase);
+            const harmonicY = Math.sin(family.b * t - layerPhase * 0.55);
+            const innerX = Math.sin(family.c * t - phase * 0.7) * family.radiusX * 0.09 * layerScale;
+            const innerY = Math.cos(family.d * t + phase * 0.6) * family.radiusY * 0.09 * layerScale;
+            const x = centerX + (family.radiusX * harmonicX + innerX) * layerScale;
+            const y = centerY + (family.radiusY * harmonicY + innerY) * layerScale;
+
+            if (step === 0) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
           }
+
+          ctx.strokeStyle = family.stroke;
+          ctx.lineWidth = family.lineWidth * (1 - layer * 0.16);
+          ctx.stroke();
         }
 
-        ctx.strokeStyle = family.stroke;
-        ctx.lineWidth = family.lineWidth;
-        ctx.stroke();
+        for (let node = 0; node < 4; node += 1) {
+          const t = node * Math.PI * 0.5 + phase * 0.18;
+          const x = centerX + family.radiusX * Math.sin(family.a * t + phase);
+          const y = centerY + family.radiusY * Math.cos(family.b * t - phase * 0.55);
+          ctx.beginPath();
+          ctx.arc(x, y, 1.5 + node * 0.3, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(180, 210, 255, 0.42)';
+          ctx.fill();
+        }
+
+        ctx.restore();
       }
     };
 
     const animate = (now) => {
+      if (document.hidden) {
+        animationFrameId = window.requestAnimationFrame(animate);
+        return;
+      }
+      if (now - lastFrameTime < 50) {
+        animationFrameId = window.requestAnimationFrame(animate);
+        return;
+      }
+      lastFrameTime = now;
       drawPattern(now - startTime);
       animationFrameId = window.requestAnimationFrame(animate);
     };
