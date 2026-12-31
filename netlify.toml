@@ -3,6 +3,9 @@
   command = ""
   publish = "."
 
+[build.environment]
+  HUGO_VERSION = ""
+
 [[headers]]
   for = "/*"
   [headers.values]
