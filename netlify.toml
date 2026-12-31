@@ -1,7 +1,7 @@
 [build]
-  # This is a framework-free static site; explicitly skip any dashboard Hugo build command.
-  command = ""
-  publish = "."
+  # Publish static files directly; no Hugo build is needed for this site.
+  command = "mkdir -p public && cp index.html favicon.svg public/ && cp -R img public/"
+  publish = "public"
 
 [build.environment]
   HUGO_VERSION = "0.173.2"
