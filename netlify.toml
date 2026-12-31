@@ -1,6 +1,6 @@
 [build]
-  # Keep the site framework-free and publish only the deployable static files.
-  command = "rm -rf public && mkdir public && cp index.html favicon.svg public/ && cp -R img public/"
+  # This is a framework-free static site; do not run a Hugo or other generator build.
+  command = "set -e; rm -rf public; mkdir public; cp index.html favicon.svg public/; cp -R img public/"
   publish = "public"
 
 [[headers]]
