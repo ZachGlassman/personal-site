@@ -119,10 +119,108 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
+.card--wide {
+  width: min(100%, 1040px);
+}
+
+.notes-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.notes-header h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.notes-summary {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: clamp(0.96rem, 2.2vw, 1.05rem);
+  line-height: 1.65;
+  max-width: 660px;
+}
+
+.notes-group {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.notes-group h2 {
+  margin: 0 0 16px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-strong);
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.note-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: rgba(11, 19, 34, 0.72);
+}
+
+.note-card h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.note-meta {
+  margin: 6px 0 0;
+  font-size: 0.82rem;
+  color: #8ba3cf;
+}
+
+.note-desc {
+  margin: 12px 0 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.note-topics {
+  margin: 12px 0 18px;
+  padding-left: 18px;
+  font-size: 0.87rem;
+  line-height: 1.55;
+  color: #c7d5f2;
+}
+
+.note-topics li + li {
+  margin-top: 3px;
+}
+
+.note-action {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 9px 14px;
+  font-size: 0.88rem;
+}
+
 footer {
   margin-top: 22px;
   color: #7f92b8;
   font-size: 0.82rem;
+}
+
+@media (max-width: 760px) {
+  .notes-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 620px) {
@@ -132,6 +230,9 @@ footer {
   .links { display: grid; grid-template-columns: 1fr 1fr; }
   a { text-align: center; }
   a.primary { grid-column: 1 / -1; }
+  .links a:last-child:nth-child(even) { grid-column: 1 / -1; }
+  .notes-header a { width: 100%; }
+  .note-action { align-self: stretch; }
 }
 
 @media (prefers-reduced-motion: reduce) {

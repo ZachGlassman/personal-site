@@ -9,6 +9,7 @@ My personal website with basic contact information and links.
 Plain static HTML, CSS, and vanilla JavaScript with no framework or runtime dependencies:
 
 - `index.html` — main landing page with Open Graph / Twitter metadata and JSON-LD
+- `notes.html` & `notes/` — archive of 10 LaTeX class note PDFs (487 pages) brought over from the original site
 - `404.html` — custom dark-themed error page matching the main site
 - `styles.css` — shared stylesheet (responsive layout, accessible contrast, reduced-motion styles)
 - `app.js` — interactive harmonic canvas background and footer year helper
