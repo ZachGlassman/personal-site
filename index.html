@@ -6,140 +6,22 @@
   <title>Zachary Glassman | Data Professional</title>
   <meta name="description" content="Zachary Glassman is a data professional working across analytics, engineering, and modern data systems." />
   <meta name="theme-color" content="#0a1020" />
-  <meta property="og:title" content="Zachary Glassman" />
-  <meta property="og:description" content="Data professional. Analytics, data engineering, and modern data systems." />
+  <meta property="og:title" content="Zachary Glassman | Data Professional" />
+  <meta property="og:description" content="Data professional. Analytics, engineering, and modern data systems." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://zacharyglassman.com/" />
+  <meta property="og:image" content="https://zacharyglassman.com/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Zachary Glassman — Data Professional. Analytics, engineering, and modern data systems." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Zachary Glassman | Data Professional" />
+  <meta name="twitter:description" content="Data professional. Analytics, engineering, and modern data systems." />
+  <meta name="twitter:image" content="https://zacharyglassman.com/og-image.png" />
   <link rel="canonical" href="https://zacharyglassman.com/" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <style>
-    :root {
-      --bg: #090f1c;
-      --panel: rgba(15, 24, 42, 0.94);
-      --text: #edf3ff;
-      --muted: #adbada;
-      --accent: #79aaff;
-      --accent-strong: #9bc1ff;
-      --border: rgba(171, 194, 238, 0.16);
-      --shadow: 0 24px 80px rgba(0, 0, 0, 0.48);
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
-      color: var(--text);
-      background:
-        radial-gradient(720px 460px at 82% -12%, rgba(110, 168, 255, .18), transparent 62%),
-        linear-gradient(145deg, #070d19 0%, var(--bg) 62%, #111c31 100%);
-      overflow-x: hidden;
-      position: relative;
-    }
-
-    #pattern {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 0;
-      pointer-events: none;
-      opacity: 0.8;
-    }
-
-    .card {
-      width: min(100%, 820px);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      background: var(--panel);
-      box-shadow: var(--shadow);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      padding: clamp(28px, 5vw, 44px);
-      position: relative;
-      z-index: 1;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(2.25rem, 7vw, 4.1rem);
-      line-height: 1.1;
-      letter-spacing: -0.045em;
-    }
-
-    .role {
-      margin: 14px 0 0;
-      color: var(--muted);
-      font-size: clamp(1rem, 2.5vw, 1.12rem);
-      line-height: 1.65;
-      max-width: 510px;
-    }
-
-    .links {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-top: 28px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
-    }
-
-    a {
-      text-decoration: none;
-      border-radius: 10px;
-      padding: 11px 14px;
-      font-size: 0.92rem;
-      font-weight: 750;
-      border: 1px solid rgba(180, 200, 240, .19);
-      color: var(--text);
-      background: rgba(25, 38, 62, .58);
-      transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
-    }
-
-    a.primary {
-      border-color: transparent;
-      color: #071126;
-      background: linear-gradient(135deg, var(--accent), #9bc1ff);
-    }
-
-    a:hover {
-      transform: translateY(-2px);
-      border-color: rgba(180, 210, 255, 0.42);
-      background: rgba(37, 55, 87, 0.82);
-    }
-
-    a.primary:hover {
-      background: linear-gradient(135deg, #91b7fa, #b1ccfa);
-    }
-
-    a:focus-visible {
-      outline: 3px solid rgba(121, 170, 255, 0.58);
-      outline-offset: 3px;
-    }
-
-    footer {
-      margin-top: 22px;
-      color: #7f92b8;
-      font-size: 0.82rem;
-    }
-
-    @media (max-width: 620px) {
-      body { padding: 14px; }
-      .card { padding: 24px; border-radius: 20px; }
-      h1 { font-size: clamp(2.1rem, 12vw, 3.2rem); }
-      .links { display: grid; grid-template-columns: 1fr 1fr; }
-      a { text-align: center; }
-      a.primary { grid-column: 1 / -1; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      a { transition: none; }
-      #pattern { display: none; }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -149,7 +31,7 @@
       "jobTitle": "Data Professional",
       "email": "mailto:zach.glassman@gmail.com",
       "sameAs": [
-        "https://github.com/zachglassman",
+        "https://github.com/ZachGlassman",
         "https://www.linkedin.com/in/zachary-glassman-7088844b/"
       ]
     }
@@ -166,171 +48,13 @@
 
     <nav class="links" aria-label="Professional links">
       <a class="primary" href="mailto:zach.glassman@gmail.com">Email me</a>
-      <a href="https://github.com/zachglassman" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://github.com/ZachGlassman" target="_blank" rel="noopener noreferrer">GitHub</a>
       <a href="https://www.linkedin.com/in/zachary-glassman-7088844b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </nav>
 
-    <footer>© <span id="year"></span></footer>
+    <footer>© <span id="year">2027</span> Zachary Glassman</footer>
   </main>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    const canvas = document.getElementById('pattern');
-    const ctx = canvas.getContext('2d', { alpha: true });
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    const randomInRange = (min, max) => min + Math.random() * (max - min);
-
-    const gcd = (a, b) => {
-      while (b !== 0) {
-        [a, b] = [b, a % b];
-      }
-      return a;
-    };
-
-    const makeFamily = (width, height) => {
-      let a = Math.floor(randomInRange(2, 10));
-      let b = Math.floor(randomInRange(3, 11));
-
-      while (gcd(a, b) !== 1) {
-        a = Math.floor(randomInRange(2, 10));
-        b = Math.floor(randomInRange(3, 11));
-      }
-
-      return {
-        a,
-        b,
-        c: Math.floor(randomInRange(2, 7)),
-        d: Math.floor(randomInRange(2, 7)),
-        basePhase: randomInRange(0, Math.PI * 2),
-        phaseVelocity: randomInRange(-0.34, 0.34),
-        centerX: randomInRange(width * 0.18, width * 0.82),
-        centerY: randomInRange(height * 0.18, height * 0.82),
-        radiusX: randomInRange(width * 0.12, width * 0.34),
-        radiusY: randomInRange(height * 0.12, height * 0.3),
-        stroke: `hsla(${Math.floor(randomInRange(195, 240))}, 90%, ${Math.floor(randomInRange(62, 78))}%, ${randomInRange(0.12, 0.22).toFixed(3)})`,
-        lineWidth: randomInRange(0.9, 1.6),
-        tilt: randomInRange(-0.42, 0.42),
-      };
-    };
-
-    let width = window.innerWidth;
-    let height = window.innerHeight;
-    let families = [];
-    const familyCount = 4;
-    const steps = 1100;
-    let animationFrameId = null;
-    let lastFrameTime = 0;
-    const startTime = performance.now();
-
-    const resizeCanvas = () => {
-      const dpr = window.devicePixelRatio || 1;
-      width = window.innerWidth;
-      height = window.innerHeight;
-      canvas.width = Math.floor(width * dpr);
-      canvas.height = Math.floor(height * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    };
-
-    const regenerateFamilies = () => {
-      families = Array.from({ length: familyCount }, () => makeFamily(width, height));
-    };
-
-    const drawPattern = (elapsedMs = 0) => {
-      const seconds = elapsedMs / 1000;
-      ctx.clearRect(0, 0, width, height);
-
-      for (const family of families) {
-        const phase = family.basePhase + family.phaseVelocity * seconds;
-        const driftX = Math.sin(seconds * 0.31 + family.basePhase) * width * 0.018;
-        const driftY = Math.cos(seconds * 0.27 + family.basePhase) * height * 0.016;
-        const centerX = family.centerX + driftX;
-        const centerY = family.centerY + driftY;
-
-        ctx.save();
-        ctx.translate(centerX, centerY);
-        ctx.rotate(family.tilt + Math.sin(seconds * 0.12 + family.basePhase) * 0.08);
-        ctx.translate(-centerX, -centerY);
-        ctx.shadowBlur = 8;
-        ctx.shadowColor = family.stroke;
-        ctx.globalCompositeOperation = 'screen';
-
-        for (let layer = 0; layer < 3; layer += 1) {
-          ctx.beginPath();
-          const layerScale = 1 - layer * 0.12;
-          const layerPhase = phase + layer * 0.38;
-
-          for (let step = 0; step <= steps; step += 1) {
-            const t = (step / steps) * Math.PI * 2;
-            const harmonicX = Math.sin(family.a * t + layerPhase);
-            const harmonicY = Math.sin(family.b * t - layerPhase * 0.55);
-            const innerX = Math.sin(family.c * t - phase * 0.7) * family.radiusX * 0.09 * layerScale;
-            const innerY = Math.cos(family.d * t + phase * 0.6) * family.radiusY * 0.09 * layerScale;
-            const x = centerX + (family.radiusX * harmonicX + innerX) * layerScale;
-            const y = centerY + (family.radiusY * harmonicY + innerY) * layerScale;
-
-            if (step === 0) ctx.moveTo(x, y);
-            else ctx.lineTo(x, y);
-          }
-
-          ctx.strokeStyle = family.stroke;
-          ctx.lineWidth = family.lineWidth * (1 - layer * 0.16);
-          ctx.stroke();
-        }
-
-        for (let node = 0; node < 4; node += 1) {
-          const t = node * Math.PI * 0.5 + phase * 0.18;
-          const x = centerX + family.radiusX * Math.sin(family.a * t + phase);
-          const y = centerY + family.radiusY * Math.cos(family.b * t - phase * 0.55);
-          ctx.beginPath();
-          ctx.arc(x, y, 1.5 + node * 0.3, 0, Math.PI * 2);
-          ctx.fillStyle = 'rgba(180, 210, 255, 0.42)';
-          ctx.fill();
-        }
-
-        ctx.restore();
-      }
-    };
-
-    const animate = (now) => {
-      if (document.hidden) {
-        animationFrameId = window.requestAnimationFrame(animate);
-        return;
-      }
-      if (now - lastFrameTime < 50) {
-        animationFrameId = window.requestAnimationFrame(animate);
-        return;
-      }
-      lastFrameTime = now;
-      drawPattern(now - startTime);
-      animationFrameId = window.requestAnimationFrame(animate);
-    };
-
-    const restart = () => {
-      resizeCanvas();
-      regenerateFamilies();
-      drawPattern(0);
-    };
-
-    restart();
-
-    if (!prefersReducedMotion) {
-      animationFrameId = window.requestAnimationFrame(animate);
-    }
-
-    window.addEventListener('resize', restart);
-    window.addEventListener('click', () => {
-      regenerateFamilies();
-      if (prefersReducedMotion) {
-        drawPattern(0);
-      }
-    });
-    window.addEventListener('beforeunload', () => {
-      if (animationFrameId !== null) {
-        window.cancelAnimationFrame(animationFrameId);
-      }
-    });
-  </script>
+  <script src="app.js" defer></script>
 </body>
 </html>
