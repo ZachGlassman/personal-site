@@ -1,6 +1,6 @@
 [build]
   # Publish static files directly; no Hugo build is needed for this site.
-  command = "mkdir -p public && cp index.html 404.html styles.css app.js favicon.svg og-image.png robots.txt sitemap.xml public/"
+  command = "mkdir -p public && cp index.html notes.html 404.html styles.css app.js favicon.svg og-image.png robots.txt sitemap.xml public/ && cp -r notes public/notes"
   publish = "public"
 
 [build.environment]
@@ -29,6 +29,11 @@
     Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
+  for = "/notes.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
   for = "/404.html"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
@@ -52,3 +57,8 @@
   for = "/og-image.png"
   [headers.values]
     Cache-Control = "public, max-age=86400, must-revalidate"
+
+[[headers]]
+  for = "/notes/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800, must-revalidate"
